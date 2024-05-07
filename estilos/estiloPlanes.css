@@ -1,0 +1,335 @@
+@import url('https://fonts.googleapis.com/css2?family=Questrial&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+/*HEADER*/
+.custom-header {
+    text-align: center;
+    background-color: #508068; 
+    padding: 22px;
+}
+
+#logoHeader img {
+    display: block;
+    width: 50px;
+    height: 50px;
+    margin: 0 auto 6px;
+}
+  
+#nombre a {
+    font-size: 22px;
+    font-family:montserrat, sans-serif;
+    color: #fff; 
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 0.1em;
+}
+
+nav div{
+    margin-top: 18px;
+    margin-bottom: 5px;
+}
+
+nav a {
+    font-family: questrial, sans-serif;
+    color: #fff;
+    text-decoration: none; 
+    font-size: 18px;
+    padding: 20px;
+}
+
+nav a:hover {
+    color: #BFDAC9;
+}
+
+nav a.active {
+    color: #A8CD61;
+}
+
+
+/*FOOTER*/
+.custom-footer {
+    text-align: center;
+    background-color: #508068; 
+    padding: 10px;
+    
+}
+
+.logo-container {
+    width: 100px; 
+    height: 100px;
+    background-color: #fff; 
+    border-radius: 50%; 
+    display: flex;  
+    margin: 0 auto 12px; 
+    overflow: hidden; 
+    align-items: center;
+}
+
+#logoFooter img {
+    max-width: 90%;
+    max-height: 90%; 
+    margin: auto;
+    display: block;
+}
+
+.footer-link-green {
+    color:  #A8CD61;
+    text-decoration: none;
+    font-family:montserrat, sans-serif;
+    font-size: 11px;
+    padding: 10px;
+    font-weight: bolder;
+}
+
+.footer-link {
+    color: #fff;
+    text-decoration: none;
+    font-family:montserrat, sans-serif;
+    font-size: 12px;
+    padding: 15px;
+}
+
+#linkLegal {
+    align-items: center;
+}
+
+.separator {
+    border-bottom: 2px solid #A8CD61; 
+    width: 22%; 
+    margin: 10px auto;
+}
+
+#linkGral {
+    padding: 2px;
+}
+
+#linkCobertura {
+    font-style: italic;
+    padding-bottom: 10px;
+}
+
+.logosApps img{
+    width: 20px; 
+    height: 20px;
+    padding: 2px;
+}
+
+.logosApps a{
+    text-decoration: none;
+}
+/**/
+
+
+/*MAIN*/
+.franja-blanca {
+    height: 80px; 
+    background-color: #fff;
+}
+
+.franja-beige {
+    height: 80px; 
+    background-color: #F4F5F5;
+}
+
+.franja-azul {
+    height: 14px; 
+    background-color: #BFDAC9;
+}
+
+
+/*Intro Planes*/
+#IntroPlanes {
+    display: flex;
+    height: 500px;
+    background-color: #F4F5F5;
+}
+
+.color-container {
+    flex: 1;
+    background-color: #A8CD61; 
+    align-items: center;
+}
+
+.image-container{
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-container img {
+    max-width: 100%;
+    max-height: 100%;
+    width: 550px;
+    height: 500px;
+}
+
+.planes-intro {
+    font-family: questrial, sans-serif;
+    font-size: 35px;
+    padding: 60px;
+}
+
+.planes-intro li {
+    font-family: questrial, sans-serif;
+    font-size: 20px;
+    text-align: justify;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+
+/*Precio Servicio*/
+.contenido-intro {
+    font-family:avenir-lt-w01_35-light1475496,avenir-lt-w05_35-light,sans-serif;
+    line-height: 1.6;
+    font-size: 18px;
+    text-align: justify;
+    padding-inline-start: 140px;
+    padding-inline-end: 140px;
+}
+
+.contenido-intro h1{
+    margin-top: 0; 
+    line-height: 0.5;
+    font-family: questrial, sans-serif;
+    font-size: 46px;
+    text-align: center;
+    color: #12463D;
+}
+
+.precios-servicios  {
+    width: 100%; 
+    max-width: 1000px;
+}
+
+.precios-servicios button {
+    margin-bottom: 10px;
+    font-family:avenir-lt-w01_35-light1475496,avenir-lt-w05_35-light,sans-serif;
+    font-size: 19px;
+    margin-bottom: 0px;
+    margin-top: 12px;
+    letter-spacing: 0.1em;
+}
+
+.container-items {
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+}
+
+.collapsible {
+    cursor: pointer;
+    padding: 20px 20px;
+    width: 100%;
+    border: none;
+    text-align: left;
+    outline: none;
+    font-size: 15px;
+}
+  
+.collapsible:hover, .collapsible.active {
+    background-color: #fff !important;
+    border: 2px solid #508068 !important; 
+    color: black !important;
+    
+}
+
+.content {
+    margin-top: 0;
+    font-size: 18px;
+    font-family:avenir-lt-w01_35-light1475496,avenir-lt-w05_35-light,sans-serif;
+    text-align: justify;
+    padding: 0 18px;
+    overflow: hidden;
+    line-height: 1.6;
+    display: none;
+    background-color: #fff;
+    color: black;
+    border: 1px solid #508068;
+}
+
+#monto {
+    color:#A8CD61;
+    font-family: questrial, sans-serif;
+    font-size: 20px;
+    text-align: right;
+}
+
+
+/*Costo Tramites*/
+#CostoTramite {
+    background-color: #F4F5F5;
+}
+
+.tables {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.tables table, th, td {
+    background-color: white;
+    font-size: 14px;
+    font-family:avenir-lt-w01_35-light1475496,avenir-lt-w05_35-light,sans-serif;
+    text-align: center; 
+    padding: 8px;
+    border: 1px solid #A8CD61;
+    border-collapse: collapse;
+    width: 1000px;
+    
+}
+
+.tables th {
+    font-size: 16px;
+    color: #fff;
+    padding: 10px;
+    background-color:#508068;
+}
+
+
+/*Cobertura*/
+#mapa {
+    margin-right: 10px;
+}
+
+.cobertura-info {
+    border: 3px solid #12463D;
+    padding: 10px;
+    margin-left: 10px;
+    font-family:avenir-lt-w01_35-light1475496,avenir-lt-w05_35-light,sans-serif;
+    width: 490px;
+    height: 550px;
+    align-content: center;
+}
+
+.fila-cobertura {
+    margin: 15px;
+}
+
+.numero-cobertura {
+    font-size: 24px;
+    color:#12463D;
+    float: left; 
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.titulo-cobertura {
+    color:#12463D;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.texto-cobertura {
+    overflow: hidden; 
+    text-align: justify;
+    font-size: 16px;
+}
+
+.linea-verde {
+    border-top: 3px solid #A8CD61;
+    margin: 15px;
+}

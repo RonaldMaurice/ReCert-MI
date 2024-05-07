@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q&A ReCertMI</title>
+    <link rel="stylesheet" href="../estilos/estiloPreguntas.css">
+</head>
+
+<body>
+    <header>
+        <div class="custom-header">
+            <div id="logoHeader">
+                <a href="#">
+                    <img src="../ims/LogoBlanco.png" alt="">
+                </a>
+            </div>
+            <div id="nombre">
+                <a href="#">ReCert Mi</a>
+            </div>
+            <nav>
+                <div>
+                    <a href="../index.html">Inicio</a>
+                    <a href="../sec_tramites/tramites.html">Trámites</a>
+                    <a href="../sec_planes/planes.html">Planes</a>
+                    <a href="../sec_contacto/contacto.html">Contacto</a>
+                    <a href="../sec_contratacion/contratacion.html">Contratación</a>
+                    <a href="#" class="active">Q&amp;A</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+
+    <main>
+        <section class="franja-beige"></section>
+
+        <section id="IntroTramites">
+            <div class="color-container">
+                <div class="tramites-intro">
+                    <h1>Q&A</h1>
+                    <p>En ReCert Mi, proporcionamos información detallada y respuestas a las consultas más comunes relacionadas con el proceso de recertificaciones médicas e investigaciones. 
+                        Desde los requisitos específicos hasta los plazos y procedimientos, nuestro objetivo es brindar claridad y orientación a médicos e investigadores que buscan renovar sus licencias y certificaciones de manera eficiente. 
+                        <br><br>Nuestro equipo experto está comprometido en ofrecer respuestas precisas y actualizadas para garantizar una experiencia sin complicaciones en todo el proceso de recertificación.
+                    </p>
+                </div>
+            </div>
+            <div class="image-container">
+                <img src="../ims/Q&A.jpg">
+            </div>
+        </section>
+
+        <section class="franja-beige"></section>
+        <section class="franja-azul"></section>
+        <section class="franja-blanca"></section>
+
+        <div class="container">
+            <section class="section">
+                <h2>Sobre Nosotros</h2>
+                <div class="faq">
+                    <h3 class="question">¿Quiénes somos?</h3>
+                    <div class="answer">
+                        <p>Somos una empresa dedicada a facilitar el proceso de recertificaciones médicas e investigaciones.</p>
+                    </div>
+                </div>
+                <div class="faq">
+                    <h3 class="question">¿Qué es lo que hacemos?</h3>
+                    <div class="answer">
+                        <p>Ofrecemos una plataforma intuitiva y servicios personalizados para ayudar a médicos e investigadores a renovar sus licencias y certificaciones de manera eficiente.</p>
+                    </div>
+                </div>
+                <div class="faq">
+                    <h3 class="question">¿Por qué elegirnos?</h3>
+                    <div class="answer">
+                        <p>Porque brindamos claridad, orientación y un proceso sin complicaciones para la recertificación médica e investigativa, respaldados por un equipo experto comprometido con la excelencia.</p>
+                    </div>
+                </div>
+            </section>
+    
+            <section class="section">
+                <h2>Trámites</h2>
+                <div class="faq">
+                    <h3 class="question">¿Qué trámites realizamos?</h3>
+                    <div class="answer">
+                        <p>Facilitamos todo el proceso de recertificación médica e investigativa, desde la solicitud hasta la renovación de licencias y certificaciones.</p>
+                    </div>
+                </div>
+                <div class="faq">
+                    <h3 class="question">¿Cuánto tiempo tarda el proceso?</h3>
+                    <div class="answer">
+                        <p>El tiempo del proceso puede variar según los requisitos específicos y la documentación necesaria, pero nos esforzamos por agilizarlo para una experiencia eficiente.</p>
+                    </div>
+                </div>
+                <div class="faq">
+                    <h3 class="question">¿Cuáles son los requisitos?</h3>
+                    <div class="answer">
+                        <p>Los requisitos pueden variar según el tipo de certificación o licencia, pero generalmente incluyen la presentación de documentación médica actualizada, créditos de educación continua y cumplimiento de estándares profesionales.</p>
+                    </div>
+                </div>
+            </section>
+    
+            <section class="section">
+                <h2>Sitios de interés</h2>
+                <div class="faq">
+                    <h3 class="question">¿Qué sitios recomendamos?</h3>
+                    <div class="answer">
+                        <p>Recomendamos una selección de sitios especializados en información médica, investigativa y educativa relacionada con la recertificación.</p>
+                    </div>
+                </div>
+                <div class="faq">
+                    <h3 class="question">¿Cómo puedo acceder a estos sitios?</h3>
+                    <div class="answer">
+                        <p>Puedes acceder a estos sitios a través de enlaces proporcionados en nuestra plataforma o directamente desde tu navegador web.</p>
+                    </div>
+                </div>
+                <div class="faq">
+                    <h3 class="question">¿Qué información proporcionan?</h3>
+                    <div class="answer">
+                        <p>Estos sitios proporcionan recursos, actualizaciones y orientación sobre temas relevantes para la recertificación médica e investigativa, incluyendo directrices, estudios clínicos y oportunidades de educación continua.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+    </main>
+
+    <script>
+        const questions = document.querySelectorAll('.question');
+    
+        questions.forEach(question => {
+            question.addEventListener('click', () => {
+                const answer = question.nextElementSibling;
+                answer.classList.toggle('active');
+            });
+        });
+    </script>
+
+    
+    <footer>
+        <div class="custom-footer"> 
+            <div class="logo-container">
+                <div id="logoFooter">          
+                       <img src="../ims/LogoColor.png" alt="">
+                </div>
+            </div>
+            <div id="linkLegal">
+                <a href="../sec_terminos/avisopriv.html" class="footer-link-green">Aviso de Privacidad</a>
+                <a href="../sec_terminos/terms.html" class="footer-link-green">Términos y Condiciones</a>
+            </div>
+            <div class="separator"></div>
+            <div id="linkGral">
+                <a href="../sec_tramites/tramites.html" class="footer-link">Trámites</a>
+                <a href="../sec_tramites/tramites.html" class="footer-link">Recertificaciones</a>
+                <a href="../sec_planes/planes.html" class="footer-link">Planes</a>
+                <a href="../sec_tramites/tramites.html" class="footer-link">Investigación</a>
+                <a href="../sec_preguntas/preguntas.html" class="footer-link">Sitios de Interés</a>
+                <a href="../sec_preguntas/preguntas.html" class="footer-link">Preguntas</a>
+                <a href="../sec_tramites/tramites.html" class="footer-link">Organización Documental</a>
+            </div>
+            <div class="separator"></div>
+            <div id="linkCobertura">
+                <a href="../sec_planes/planes.html" class="footer-link-green">CDMX - s/c: República Mexicana - Internacional </a>
+            </div>
+            <div class="logosApps">
+                <a href="#">
+                    <img src="../ims/iconMail.png" alt="">
+                </a>
+                <a href="#">
+                    <img src="../ims/iconWhats.png" alt="">
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
