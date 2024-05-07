@@ -1,0 +1,118 @@
+/*HEADER*/
+.custom-header {
+    text-align: center;
+    background-color: #508068;
+    padding: 22px;
+}
+
+#logoHeader img {
+    display: block;
+    width: 50px;
+    height: 50px;
+    margin: 0 auto 6px;
+}
+
+#nombre a {
+    font-size: 22px;
+    font-family: montserrat, sans-serif;
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 0.1em;
+}
+
+nav div {
+    margin-top: 18px;
+    margin-bottom: 5px;
+}
+
+nav a {
+    font-family: questrial, sans-serif;
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 20px;
+}
+
+nav a:hover {
+    color: #BFDAC9;
+}
+
+nav a.active {
+    color: #A8CD61;
+}
+
+/**/
+
+
+/*FOOTER*/
+.custom-footer {
+    text-align: center;
+    background-color: #508068;
+    padding: 10px;
+
+}
+
+.logo-container {
+    width: 100px;
+    height: 100px;
+    background-color: #fff;
+    border-radius: 50%;
+    display: flex;
+    margin: 0 auto 12px;
+    overflow: hidden;
+    align-items: center;
+}
+
+#logoFooter img {
+    max-width: 90%;
+    max-height: 90%;
+    margin: auto;
+    display: block;
+}
+
+.footer-link-green {
+    color: #A8CD61;
+    text-decoration: none;
+    font-family: montserrat, sans-serif;
+    font-size: 11px;
+    padding: 10px;
+    font-weight: bolder;
+}
+
+.footer-link {
+    color: #fff;
+    text-decoration: none;
+    font-family: montserrat, sans-serif;
+    font-size: 12px;
+    padding: 15px;
+}
+
+#linkLegal {
+    align-items: center;
+}
+
+.separator {
+    border-bottom: 2px solid #A8CD61;
+    width: 22%;
+    margin: 10px auto;
+}
+
+#linkGral {
+    padding: 2px;
+}
+
+#linkCobertura {
+    font-style: italic;
+    padding-bottom: 10px;
+}
+
+.logosApps img {
+    width: 20px;
+    height: 20px;
+    padding: 2px;
+}
+
+.logosApps a {
+    text-decoration: none;
+}
