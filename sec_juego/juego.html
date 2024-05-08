@@ -3,13 +3,43 @@
   <head>
     <meta charset="UTF-8" />
     <title>Adivina el Número</title>
+    <link rel="stylesheet" href="../estilos/estiloJuego.css">
     <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
     <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
     <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
   </head>
   <body>
     <div id="root"></div>
+    
+
     <script type="text/babel">
+      
+      //header
+      function Head(props) {
+            return (
+                <header>
+                    <div className="custom-header" style={{ backgroundColor: props.backgroundColor || '#508068'}}>
+                        <div id="logoHeader">
+                            <a href="../index.html">
+                                <img src="../ims/LogoBlanco.png" alt=""/>
+                            </a>
+                        </div>
+                        <div id="nombre">
+                            <a href="../index.html">ReCert MI</a>
+                        </div>
+                        <nav>
+                            <div>
+                                {props.links.map((link, index) => (
+                                <a key={index} href={link.url}>{link.name}</a>
+                                ))}
+                            </div>
+                        </nav>
+                    </div>
+                </header>
+            );
+        }
+
+      //JUEGO
       function JuegoNumero() {
         const estiloInput = {
           padding: '10px',
@@ -74,23 +104,90 @@
         );
       }
 
+      //footer
+      function Foot(props) {
+            return (
+                <footer>
+                    <div className="custom-footer" style={{ backgroundColor: props.backgroundColor || '#508068'}}> 
+                        <div className="logo-container">
+                            <div id="logoFooter">
+                                <img src={props.logo} alt=""/>
+                            </div>
+                        </div>
+                        <div id="linkLegal">
+                            <a href="../sec_terminos/avisopriv.html" className="footer-link-green" style={{ color : props.color}}>Aviso de Privacidad</a>
+                            <a href="../sec_terminos/terms.html" className="footer-link-green" style={{ color : props.color}}>Términos y Condiciones</a>
+                        </div>
+                        <div className="separator" style={{ borderBottom: props.line}}></div>
+                        <div id="linkGral">
+                            {props.links.map((link, index) => (
+                                <a key={index} href={link.url} className="footer-link">{link.name}</a>
+                            ))}
+                        </div>
+                        <div className="separator" style={{ borderBottom: props.line}}></div>
+                        <div id="linkCobertura">
+                            <a href="../sec_planes/planes.html" className="footer-link-green" style={{ color : props.color}}>CDMX - s/c: República Mexicana - Internacional </a>
+                        </div>
+                        <div className="logosApps">
+                            {props.imgs.map((imagelink, index) => (
+                                <img key={index} src={imagelink.url}/>
+                            ))}
+                        </div>
+                    </div>
+                </footer>
+            )
+        }
+
+
       function MiApp() {
-        const estiloApp = {
-          textAlign: 'center',
-          fontFamily: 'Arial, sans-serif'
-        };
+      //   const estiloApp = {
+      //     textAlign: 'center',
+      //     fontFamily: 'Arial, sans-serif'
+      //   };
 
         return (
-          <div style={estiloApp}>
+          <div>
+            <Head
+                    backgroundColor="purple" 
+                    links={[
+                        { name: "Inicio", url:"../index.html" },
+                        { name: "Tramites", url: "../sec_tramites/tramites.html" },  
+                    ]}
+                    />
+            <br/>
             <h1>Juego de Adivinanza</h1>
             <JuegoNumero />
+            <br/>
+
+            <Foot
+                    logo="../ims/fundador2.png"
+                    backgroundColor="purple" 
+                    color="lightgreen"
+                    line= "2px solid white"
+                    links={[
+                        { name: "Inicio", url:"../index.html" },
+                        { name: "Planes", url: "../sec_planes/planes.html" }, 
+                        { name: "Contacto", url: "../sec_contacto/contacto.html" }, 
+                        { name: "Q&A", url: "../sec_preguntas/preguntas.html" }, 
+                    ]}
+                    imgs={[
+                        { url:"../ims/iconMail.png" },
+                        { url:"../ims/iconMail.png" },
+                        { url:"../ims/iconMail.png" },
+                        { url:"../ims/iconMail.png" },
+                        { url:"../ims/iconMail.png" },
+                        { url:"../ims/iconMail.png" },
+                        { url:"../ims/iconMail.png" },
+                        { url:"../ims/iconMail.png" },
+                        { url:"../ims/iconMail.png" },
+                        
+                    ]}
+                    />
           </div>
         );
       }
 
-      const container = document.getElementById('root');
-      const root = ReactDOM.createRoot(container);
-      root.render(<MiApp />);
+      ReactDOM.render(<MiApp/>, document.getElementById('root'));
     </script>
   </body>
 </html>
