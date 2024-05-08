@@ -1,74 +1,96 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Juego 4</title>
-    <link rel="stylesheet" href="../estilos/estiloJuego.css">
-</head>
-<body>
-    <header>
-        <div class="custom-header">
-            <div id="logoHeader">
-                <a href="#">
-                    <img src="../ims/LogoBlanco.png" alt="">
-                </a>
-            </div>
-            <div id="nombre">
-                <a href="#">ReCert MI</a>
-            </div>
-            <nav>
-                <div>
-                    <a href="../index.html">Inicio</a>
-                    <a href="../sec_tramites/tramites.html">Trámites</a>
-                    <a href="../sec_planes/planes.html">Planes</a>
-                    <a href="../sec_contacto/contacto.html">Contacto</a>
-                    <a href="../sec_contratacion/contratacion.html">Contratación</a>
-                    <a href="../sec_preguntas/preguntas.html">Q&amp;A</a>
-                    <a href="#" class="active">Juego</a>
-                </div>
-            </nav>
-        </div>
-    </header>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Adivina el Número</title>
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="text/babel">
+      function JuegoNumero() {
+        const estiloInput = {
+          padding: '10px',
+          fontSize: '16px',
+          margin: '10px 0',
+          width: '250px'
+        };
 
-    <footer>
-        <div class="custom-footer"> 
-            <div class="logo-container">
-                <div id="logoFooter">
-                    <img src="../ims/LogoColor.png" alt="">
-                </div>
-            </div>
-            <div id="linkLegal">
-                <a href="sec_terminos/avisopriv.html" class="footer-link-green">Aviso de Privacidad</a>
-                <a href="sec_terminos/terms.html" class="footer-link-green">Términos y Condiciones</a>
-            </div>
-            <div class="separator"></div>
-            <div id="linkGral">
-                <a href="sec_tramites/tramites.html" class="footer-link">Trámites</a>
-                <a href="sec_tramites/tramites.html" class="footer-link">Recertificaciones</a>
-                <a href="sec_planes/planes.html" class="footer-link">Planes</a>
-                <a href="sec_tramites/tramites.html" class="footer-link">Investigación</a>
-                <a href="sec_preguntas/preguntas.html" class="footer-link">Sitios de Interés</a>
-                <a href="sec_preguntas/" class="footer-link">Preguntas</a>
-                <a href="sec_planes/planes.html" class="footer-link">Organización Documental</a>
-            </div>
-            <div class="separator"></div>
-            <div id="linkCobertura">
-                <a href="sec_planes/planes.html" class="footer-link-green">CDMX - s/c: República Mexicana - Internacional </a>
-            </div>
-            <div class="logosApps">
-                <a href="mailto:recertmi@gmail.com">
-                    <img src="../ims/iconMail.png" alt="">
-                </a>
-                <a href="#">
-                    <img src="../ims/iconWhats.png" alt="">
-                </a>
-            </div>
-        </div>
-    </footer>
+        const estiloBoton = {
+          fontSize: '16px',
+          padding: '10px 20px',
+          backgroundColor: '#8f47c9',
+          color: 'white',
+          border: 'none',
+          borderRadius: '5px',
+          cursor: 'pointer'
+        };
 
-    <script>
+        const estiloDiv = {
+          display: 'flex',
+          flexDirection: 'column',
+          alignItems: 'center',
+          marginTop: '50px'
+        };
 
+        let numeroAleatorio = Math.floor(Math.random() * 15) + 1;
+        let intentos = 2;
+        let valorIngresado = 0;
+        
+        function actualizarValorIngresado(e) {
+          valorIngresado = parseInt(e.target.value);
+        }
+
+        function verificarNumero() {
+          if (intentos > 0) {
+            if (valorIngresado === numeroAleatorio) {
+              alert("¡Correcto! Has adivinado el número.");
+              if (window.confirm("Has ganado. ¿Quieres jugar de nuevo?")) {
+                numeroAleatorio = Math.floor(Math.random() * 15) + 1;
+                intentos = 2;
+              }
+            } else {
+              intentos--;
+              if (intentos === 0) {
+                alert("Incorrecto. No te quedan intentos. El número correcto era " + numeroAleatorio);
+                if (window.confirm("¿Quieres jugar de nuevo?")) {
+                  numeroAleatorio = Math.floor(Math.random() * 15) + 1;
+                  intentos = 2;
+                }
+              } else {
+                alert("Incorrecto. Te quedan " + intentos + " intentos.");
+              }
+            }
+          }
+        }
+
+        return (
+          <div style={estiloDiv}>
+            <input type="number" onChange={actualizarValorIngresado} placeholder="Adivina un número entre 1 y 15" style={estiloInput} />
+            <button onClick={verificarNumero} style={estiloBoton}>Validar Número</button>
+          </div>
+        );
+      }
+
+      function MiApp() {
+        const estiloApp = {
+          textAlign: 'center',
+          fontFamily: 'Arial, sans-serif'
+        };
+
+        return (
+          <div style={estiloApp}>
+            <h1>Juego de Adivinanza</h1>
+            <JuegoNumero />
+          </div>
+        );
+      }
+
+      const container = document.getElementById('root');
+      const root = ReactDOM.createRoot(container);
+      root.render(<MiApp />);
     </script>
-</body>
+  </body>
 </html>
