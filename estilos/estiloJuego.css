@@ -80,6 +80,7 @@ nav a.active {
     font-weight: bolder;
 }
 
+
 .footer-link {
     color: #fff;
     text-decoration: none;
@@ -120,4 +121,29 @@ nav a.active {
 h1 {
     text-align: center;
     font-family: montserrat, sans-serif;
+}
+
+#estiloBoton {
+    font-size: 16px;
+    padding: 10px 20px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    cursor: pointer;
+}
+
+#estiloInput {
+    padding: 10px;
+    font-size: 16px;
+    margin: 10px;
+    width: 250px;
+    margin-bottom: 30px;
+}
+
+#estiloDiv {
+    display: flex;
+    flex-Direction: column;
+    align-Items: center;
+    margin-top: 0px;
 }

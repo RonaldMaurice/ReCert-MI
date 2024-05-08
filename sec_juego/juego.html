@@ -40,31 +40,8 @@
         }
 
       //JUEGO
-      function JuegoNumero() {
-        const estiloInput = {
-          padding: '10px',
-          fontSize: '16px',
-          margin: '10px 0',
-          width: '250px'
-        };
-
-        const estiloBoton = {
-          fontSize: '16px',
-          padding: '10px 20px',
-          backgroundColor: '#8f47c9',
-          color: 'white',
-          border: 'none',
-          borderRadius: '5px',
-          cursor: 'pointer'
-        };
-
-        const estiloDiv = {
-          display: 'flex',
-          flexDirection: 'column',
-          alignItems: 'center',
-          marginTop: '50px'
-        };
-
+      function JuegoNumero(props) {
+        
         let numeroAleatorio = Math.floor(Math.random() * 15) + 1;
         let intentos = 2;
         let valorIngresado = 0;
@@ -97,9 +74,9 @@
         }
 
         return (
-          <div style={estiloDiv}>
-            <input type="number" onChange={actualizarValorIngresado} placeholder="Adivina un número entre 1 y 15" style={estiloInput} />
-            <button onClick={verificarNumero} style={estiloBoton}>Validar Número</button>
+          <div id="estiloDiv">
+            <input type="number" onChange={actualizarValorIngresado} placeholder="Adivina un número entre 1 y 15" id= "estiloInput" />
+            <button id="estiloBoton"onClick={verificarNumero} style={{ backgroundColor: props.backgroundColor || '#508068'}}>Validar Número</button>
           </div>
         );
       }
@@ -148,7 +125,7 @@
         return (
           <div>
             <Head
-                    backgroundColor="purple" 
+                     
                     links={[
                         { name: "Inicio", url:"../index.html" },
                         { name: "Tramites", url: "../sec_tramites/tramites.html" },  
@@ -156,12 +133,12 @@
                     />
             <br/>
             <h1>Juego de Adivinanza</h1>
-            <JuegoNumero />
+            <JuegoNumero backgroundColor="#A8CD61"/>
             <br/>
 
             <Foot
                     logo="../ims/fundador2.png"
-                    backgroundColor="purple" 
+                    
                     color="lightgreen"
                     line= "2px solid white"
                     links={[
